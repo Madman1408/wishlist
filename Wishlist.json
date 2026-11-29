@@ -1,8 +1,15 @@
 {
   "_metadata_": {
-    "streamer": "cherteya",
+    "streamer": "Cherteya",
     "lastUpdated": "27.11.2026 20:35",
-    "showRandomBtn": true
+    "showRandomBtn": true,
+    "gamesUrl": "https://madman1408.github.io/games/",
+    "donate1Url": "https://www.donationalerts.com/r/test",
+    "donate1Name": "DONATIONALERTS",
+    "donate2Url": "https://new.donatepay.ru/@test",
+    "donate2Name": "DONATEPAY",
+    "donate3Url": "https://send.monobank.ua/jar/test",
+    "donate3Name": "MONOBANK"
   },
   "games": [
     {
