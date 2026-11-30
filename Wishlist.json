@@ -1,7 +1,7 @@
 {
   "_metadata_": {
     "streamer": "Cherteya",
-    "lastUpdated": "01.12.2026 03:48",
+    "lastUpdated": "01.12.2026 03:49",
     "showRandomBtn": false,
     "gamesUrl": "https://madman1408.github.io/games/",
     "donate1Url": "https://www.donationalerts.com/r/test",
@@ -1413,23 +1413,40 @@
       "type": "Игра",
       "status": "В вишлисте",
       "steamAppId": "4992070",
-      "poster": "https://cdn.cloudflare.steamstatic.com/steam/apps/4992070/library_600x900_2x.jpg",
-      "backdrop": "https://store.akamai.steamstatic.com/images/storepagebackground/app/4992070?t=1787671820",
+      "poster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4992070/6d1cfe1669d8a9ca227e2c855ebb16be5c3b75e7/library_capsule_2x.jpg?t=1795433927",
+      "backdrop": "https://store.akamai.steamstatic.com/images/storepagebackground/app/4992070?t=1795433927",
       "dateRequested": "14.08.2026",
       "year": "2026",
       "price": "$3,99 / 290 ₽ / 155 ₴ / 1 930 ₸",
       "isFree": "false",
-      "studios": "Mr.Duck (Изд: Mr.Duck)",
+      "studios": "Mr.Duck (Изд: Sandouq Studio)",
       "genres": "Казуальные игры, Симуляторы",
       "platforms": "Windows",
       "overview": "Sort Them Ducks — это уютный симулятор организации, в котором вы сортируете более 4000 уникальных резиновых уточек по нужным полкам. Наслаждайтесь приятным процессом превращения захламлённого магазина уточек в идеально организованную коллекцию в своём собственном темпе.",
-      "detailedDesc": "Sort Them Ducks — это уютный симулятор организации с простой целью: собирайте резиновых уточек и расставляйте их по нужным полкам. Откройте для себя тысячи уникальных уточек, разблокируйте полезные способности и превратите захламлённый магазин в идеально организованную коллекцию — уточка за уточкой.Уютный симулятор сортировки уточекПривезли тысячи резиновых уточек, но все они перемешаны. Уточки-пираты, уточки-волшебники, космонавты, рыцари, повара, динозавры и многие другие разбросаны по всему магазину. Ваша задача — рассортировать каждую уточку по нужной категории и навести порядок на полках.Никакой спешки. Никакого давления. Просто уточки.От полного хаоса к идеальному порядкуКаждая полка начинается пустой, а уточки повсюду.По мере того как вы организуете магазин, полки постепенно заполняются яркими коллекциями, и каждый раздел выглядит всё более завершённым. Наблюдать, как магазин превращается из беспорядка в идеально организованную витрину, приятно на каждом этапе.Собирай, сортируй, повторяйСобирайте уточек по всему магазину, определяйте их категорию и расставляйте по нужным полкам.Чем лучше вы знаете своих уточек, тем быстрее организуете магазин. Каждая правильно рассортированная уточка приносит деньги, которые помогут улучшить ваши способности.Улучшайте свои навыки сортировки уточекРазблокируйте мощные улучшения, которые делают организацию ещё приятнее.Носите больше уточек за раз, двигайтесь быстрее, подсвечивайте подходящих уточек, узнавайте нужную полку, автоматически собирайте уточек поблизости и разблокируйте всё больше способностей по мере роста вашей коллекции.Тысячи уточек, которые предстоит открытьБолее 4000 уникальных резиновых уточек — на каждой полке найдётся что-то новое.Собирайте тематические коллекции, изучайте каждую категорию и наслаждайтесь заполнением магазина яркими витринами причудливых уточек.Основные особенности🦆 Сортируйте более 4000 уникальных резиновых уточек по нужным полкам.🏪 Организуйте яркий магазин уточек, полный тематических коллекций.💰 Зарабатывайте деньги за каждую правильно рассортированную уточку.⭐ Разблокируйте улучшения, повышающие грузоподъёмность, скорость передвижения, поиск и организацию.📚 Откройте сотни категорий уточек и заполните каждую полку.🎮 Расслабляющий и приятный геймплей без ограничений по времени и штрафов.✨ Наблюдайте, как магазин превращается из полного хаоса в идеально организованный рай для уточек.",
       "metacriticScore": "Нет оценок",
       "metacriticUrl": "",
       "website": "",
       "dlcCount": "0",
-      "altPoster": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2026/08/sort-them-ducks-tag-page-cover-art.jpg?q=50&fit=crop&w=480&h=600&dpr=1.5",
-      "datePriceUpdated": "30.08.2026"
+      "datePriceUpdated": "01.12.2026",
+      "showReviewText": false,
+      "originalPrice": "",
+      "discountPercent": 0,
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4992070/6e89a522a64921952e40603ed8f0f95d8541236d/ss_6e89a522a64921952e40603ed8f0f95d8541236d.1920x1080.jpg?t=1795433927",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4992070/cf6f623089be104845432b4d50280a988fac4e80/ss_cf6f623089be104845432b4d50280a988fac4e80.1920x1080.jpg?t=1795433927",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4992070/e9d8e561b771f35eb87133d28f0ec7463f6f56e2/ss_e9d8e561b771f35eb87133d28f0ec7463f6f56e2.1920x1080.jpg?t=1795433927",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4992070/9674cb0871927eeeb98b00b746444b129f2ec9a0/ss_9674cb0871927eeeb98b00b746444b129f2ec9a0.1920x1080.jpg?t=1795433927",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4992070/21c8c46f1f4b38dfea8e111ffa6646a4dbd30815/ss_21c8c46f1f4b38dfea8e111ffa6646a4dbd30815.1920x1080.jpg?t=1795433927",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4992070/9aa494251b75093ba659438969c6b0b019a7a784/ss_9aa494251b75093ba659438969c6b0b019a7a784.1920x1080.jpg?t=1795433927",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4992070/eed32200fc52bfe1fbe4a32c1abc5779516f54f5/ss_eed32200fc52bfe1fbe4a32c1abc5779516f54f5.1920x1080.jpg?t=1795433927",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4992070/fd52600c2ff71077c4de7489cd707c9cd14e206c/ss_fd52600c2ff71077c4de7489cd707c9cd14e206c.1920x1080.jpg?t=1795433927",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4992070/851c391a8308796251755e798724483b7b3bee39/ss_851c391a8308796251755e798724483b7b3bee39.1920x1080.jpg?t=1795433927",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4992070/67cf163c916672c18e56cb66d6ca94e741d3ada6/ss_67cf163c916672c18e56cb66d6ca94e741d3ada6.1920x1080.jpg?t=1795433927"
+      ],
+      "trailers": [
+        "https://video.akamai.steamstatic.com/store_trailers/4992070/637276382/dba3d5130baf4ecb1c1e23f3e3fb44c971bc61aa/1793072386/hls_264_master.m3u8?t=1793195930",
+        "https://video.akamai.steamstatic.com/store_trailers/4992070/1539188594/8d91de1d2dc72379aaa384b0323b04935f073656/1786627646/hls_264_master.m3u8?t=1786629269"
+      ]
     },
     {
       "id": 4369130,
