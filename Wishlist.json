@@ -1384,7 +1384,6 @@
       "metacriticUrl": "",
       "website": "",
       "dlcCount": "3",
-      "altPoster": "https://i.playground.ru/e/QhbcOF3xOzjtmdNg1fC_UA.jpeg",
       "datePriceUpdated": "01.12.2026",
       "originalPrice": "",
       "discountPercent": 0,
@@ -1405,7 +1404,8 @@
         "https://video.akamai.steamstatic.com/store_trailers/3812600/527462897/06a7a11601f877072cb161df88cbe186b6b41d49/1784808798/hls_264_master.m3u8?t=1784815572",
         "https://video.akamai.steamstatic.com/store_trailers/3812600/1658911066/2f54ba3d0cf2cf1220c9cc8c47707637b7b7d7da/1763131902/hls_264_master.m3u8?t=1765311300",
         "https://video.akamai.steamstatic.com/store_trailers/3812600/1382391646/3c49df4d9287e172150db73261ebe8bf876b161e/1782928283/hls_264_master.m3u8?t=1784815675"
-      ]
+      ],
+      "showReviewText": false
     },
     {
       "id": 4992070,
