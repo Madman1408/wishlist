@@ -1,7 +1,7 @@
 {
   "_metadata_": {
     "streamer": "Cherteya",
-    "lastUpdated": "01.12.2026 03:47",
+    "lastUpdated": "01.12.2026 03:48",
     "showRandomBtn": false,
     "gamesUrl": "https://madman1408.github.io/games/",
     "donate1Url": "https://www.donationalerts.com/r/test",
@@ -1463,7 +1463,6 @@
       "metacriticUrl": "",
       "website": "https://www.tbjbu2.com/",
       "dlcCount": "0",
-      "altPoster": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4796830/d0f51a2e0497ac208b2604562779b648015eb7f3/header.jpg?t=1780759042",
       "datePriceUpdated": "01.12.2026",
       "originalPrice": "",
       "discountPercent": 0,
@@ -1483,7 +1482,8 @@
         "https://video.akamai.steamstatic.com/store_trailers/4796830/1290558545/f1870dd427b4ca88efc01a4c0d0a6569aee4e95c/1787156647/hls_264_master.m3u8?t=1787157021",
         "https://video.akamai.steamstatic.com/store_trailers/4796830/2013398422/fdef15b188a681ce35d694c84d43c28dd3d4cee6/1787138135/hls_264_master.m3u8?t=1787150013",
         "https://video.akamai.steamstatic.com/store_trailers/4796830/105928577/14082755e86d0005d45c47fe75dd542e791063e2/1780364627/hls_264_master.m3u8?t=1786299531"
-      ]
+      ],
+      "showReviewText": false
     },
     {
       "id": 4075740,
